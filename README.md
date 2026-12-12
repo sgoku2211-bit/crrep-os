@@ -1,34 +1,48 @@
 <p align="center">
-  <img src="assets/crrep-os-mark.png" alt="CRREP OS cube mark" width="88" />
+  <img src="assets/crrep-os-mark.png" alt="Símbolo cúbico de CRREP OS" width="76" />
 </p>
 
 <h1 align="center">CRREP OS</h1>
-<p align="center"><strong>CRM &amp; ERP for marketing agencies</strong></p>
+<p align="center"><strong>Operación comercial, campañas y finanzas para agencias</strong></p>
 
----
+CRREP OS reúne en una aplicación de escritorio el trabajo comercial y operativo de una agencia. Clientes, campañas, proyectos y finanzas se relacionan en un mismo entorno para consultar el avance y los resultados de cada cuenta.
+
+## Funciones
+
+- **CRM y ventas** — empresas, contactos, oportunidades, propuestas, servicios y contratos.
+- **Campañas y contenido** — calendario editorial, piezas creativas, cuentas publicitarias, presupuestos e importación CSV de Meta Ads y Google Ads.
+- **Proyectos y equipo** — entregables, proveedores, tareas y registro de horas.
+- **Finanzas** — facturas, pagos, cobros pendientes, gastos, tarjetas e informes anuales.
+- **Rentabilidad** — ingresos, inversión y costos relacionados con cada cliente, proyecto y campaña.
+- **Gestión** — paneles, automatizaciones y asistente de IA con revisión previa de los cambios propuestos.
+
+## Vistas del producto
+
+<p align="center"><img src="assets/screens/overview.png" alt="Panel de indicadores de CRREP OS" width="900" /></p>
+
+| Calendario de contenidos | Rentabilidad por cliente |
+| --- | --- |
+| <img src="assets/screens/content-calendar.png" alt="Calendario editorial" width="500" /> | <img src="assets/screens/profitability.png" alt="Informe de rentabilidad por cliente" width="500" /> |
 
 ## English
 
-CRREP OS brings an agency’s client relationships, campaign work, delivery, and financial overview into one desktop workspace. It combines CRM workflows with the operational tools agencies use to manage work from the first conversation through reporting.
+CRREP OS brings agency sales and delivery work into a desktop workspace. Client relationships, campaigns, projects and financial records connect so teams can follow activity and results across accounts.
 
-### Product areas
+- **CRM and sales** — companies, contacts, opportunities, proposals, services and contracts.
+- **Campaigns and content** — editorial calendar, creative pieces, ad accounts, budgets and CSV imports from Meta Ads and Google Ads.
+- **Projects and team** — deliverables, vendors, tasks and time tracking.
+- **Finance** — invoices, payments, receivables, expenses, cards and annual reports.
+- **Profitability** — income, media spend and costs associated with each client, project and campaign.
+- **Management** — dashboards, configurable automations and an AI assistant with review of proposed changes.
 
-- **CRM and sales:** companies, contacts, opportunities, proposals, services, and contracts.
-- **Campaign operations:** campaign planning, content calendar, creative review, advertising-account records, spend imports from Meta Ads and Google Ads CSV files, and reconciliation.
-- **Delivery and team:** projects, deliverables, time tracking, vendors, and operational follow-up.
-- **Finance and performance:** invoice and payment records, receivables, expenses, agency cards, annual overviews, and profitability by client, project, and campaign.
-- **Management tools:** operational and financial dashboards, configurable automations, and an AI assistant that prepares changes for review before they are saved.
-- **Desktop workspace:** Windows and Linux builds with data kept in an encrypted local SQLite database.
+### Product views
 
-## Español
+<p align="center"><img src="assets/screens/overview.png" alt="CRREP OS business dashboard" width="900" /></p>
 
-CRREP OS reúne en un mismo espacio de escritorio las relaciones con clientes, el trabajo de campañas, la ejecución de proyectos y la situación económica de una agencia. Combina procesos de CRM con herramientas de gestión ERP para seguir el trabajo desde el primer contacto hasta los informes.
+| Content calendar | Client profitability |
+| --- | --- |
+| <img src="assets/screens/content-calendar.png" alt="Editorial calendar" width="500" /> | <img src="assets/screens/profitability.png" alt="Client profitability report" width="500" /> |
 
-### Módulos
+---
 
-- **CRM y ventas:** empresas, contactos, oportunidades, propuestas, servicios y contratos.
-- **Operación de campañas:** planificación, calendario de contenidos, revisión de piezas, cuentas publicitarias, importación de gastos desde archivos CSV de Meta Ads y Google Ads, y conciliación.
-- **Trabajo y equipo:** proyectos, entregables, registro de horas, proveedores y seguimiento operativo.
-- **Finanzas y rendimiento:** registros de facturas y pagos, cuentas por cobrar, gastos, tarjetas de la agencia, informes anuales y rentabilidad por cliente, proyecto y campaña.
-- **Gestión:** dashboards operativos y financieros, automatizaciones configurables y un asistente de IA que prepara cambios para revisión antes de guardarlos.
-- **Aplicación de escritorio:** versiones para Windows y Linux, con los datos almacenados en una base SQLite local cifrada.
+[Ver Flujo · View Flujo](https://github.com/sgoku2211-bit/flujo)
