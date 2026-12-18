@@ -23,26 +23,3 @@ CRREP OS reúne en una aplicación de escritorio el trabajo comercial y operativ
 | Calendario de contenidos | Rentabilidad por cliente |
 | --- | --- |
 | <img src="assets/screens/content-calendar.png" alt="Calendario editorial" width="500" /> | <img src="assets/screens/profitability.png" alt="Informe de rentabilidad por cliente" width="500" /> |
-
-## English
-
-CRREP OS brings agency sales and delivery work into a desktop workspace. Client relationships, campaigns, projects and financial records connect so teams can follow activity and results across accounts.
-
-- **CRM and sales** — companies, contacts, opportunities, proposals, services and contracts.
-- **Campaigns and content** — editorial calendar, creative pieces, ad accounts, budgets and CSV imports from Meta Ads and Google Ads.
-- **Projects and team** — deliverables, vendors, tasks and time tracking.
-- **Finance** — invoices, payments, receivables, expenses, cards and annual reports.
-- **Profitability** — income, media spend and costs associated with each client, project and campaign.
-- **Management** — dashboards, configurable automations and an AI assistant with review of proposed changes.
-
-### Product views
-
-<p align="center"><img src="assets/screens/overview.png" alt="CRREP OS business dashboard" width="900" /></p>
-
-| Content calendar | Client profitability |
-| --- | --- |
-| <img src="assets/screens/content-calendar.png" alt="Editorial calendar" width="500" /> | <img src="assets/screens/profitability.png" alt="Client profitability report" width="500" /> |
-
----
-
-[Ver Flujo · View Flujo](https://github.com/sgoku2211-bit/flujo)
